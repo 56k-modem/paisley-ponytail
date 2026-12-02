@@ -107,17 +107,6 @@ def _zulu() -> str:
 
 # ── Banner ──────────────────────────────────────────────────────────────
 
-LOGO_PAISLEY = (
-    "  [phase]█▀█ █▀█ █ █▀▀ █   █▀▀ █ █[/]\n"
-    "  [phase]█▀▀ █▀█ █ ▀▀█ █   █▀▀ ▀█▀[/]\n"
-    "  [phase]▀   ▀ ▀ ▀ ▀▀▀ ▀▀▀ ▀▀▀  ▀ [/]"
-)
-
-LOGO_PONYTAIL = (
-    "  [brand]█▀█ █▀█ █▀█ █ █ ▀█▀ █▀█ █ █  [/]\n"
-    "  [brand]█▀▀ █ █ █ █ ▀█▀  █  █▀█ █ █  [/]\n"
-    "  [brand]▀   ▀▀▀ ▀ ▀  ▀   ▀  ▀ ▀ ▀ ▀▀▀[/]"
-)
 
 SCANLINE = "[zulu]" + "▔" * 68 + "[/]"
 
@@ -176,8 +165,6 @@ def show_banner(*, cold_start: bool = False):
         f"[strip] PPTY TWR [/] [dim]│[/] [ident]SECTOR ARCHIVE[/] [dim]│[/] "
         f"[scope]WAYBACK RADAR[/] [dim]│[/] [zulu]{zulu}[/] [dim]│[/] "
         f"[brand]v{VERSION}[/]\n\n"
-        f"{LOGO_PAISLEY}\n"
-        f"{LOGO_PONYTAIL}\n\n"
         f"  {SCANLINE}\n"
         f"  [scope]THE WEBSHOTS RESURRECTOR[/]  [dim]▪[/]  "
         f"[brand]ARCHIVE PHOTO RECOVERY SYSTEM[/]\n"
